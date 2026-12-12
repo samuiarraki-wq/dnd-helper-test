@@ -1,0 +1,475 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>D&D DM Screen</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Crimson+Text:wght@400;600;700&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <div class="app-container">
+
+        <!-- SIDEBAR -->
+        <aside class="sidebar" id="sidebar">
+
+            <div class="brand">
+                <h1>DM SCREEN</h1>
+                <p>DUNGEON MASTER ARCHIVE</p>
+            </div>
+
+            <nav class="navigation">
+                <button class="nav-item active" data-page="dashboard">
+                    <span>⌂</span>
+                    	หน้าหลัก
+                </button>
+
+                <button class="nav-item" data-page="reference">
+                    <span>▤</span>
+                    	คลังข้อมูลอ้างอิง
+                </button>
+
+                <button class="nav-item" data-page="collections">
+                    <span>✧</span>
+                    	คลังส่วนตัว
+                </button>
+            </nav>
+
+            <div class="sidebar-footer">
+                <p>FOR THE DUNGEON MASTER</p>
+            </div>
+
+        </aside>
+
+
+        <!-- MAIN CONTENT -->
+        <main class="main-content">
+
+            <!-- TOPBAR -->
+            <header class="topbar">
+
+                <button class="menu-toggle" id="menuToggle">
+                    ☰
+                </button>
+
+                <div class="breadcrumb">
+                    <span>ARCHIVE</span>
+                    <span>/</span>
+                    <strong>Dashboard</strong>
+                </div>
+
+                <div class="topbar-right">
+                    <span>DM ARCHIVE</span>
+                </div>
+
+            </header>
+
+
+            <!-- PAGE CONTENT -->
+            <div class="page-container">
+                <!-- DASHBOARD PAGE -->
+                <section class="page active" id="dashboard">
+
+                    <!-- WELCOME BANNER -->
+                    <div class="welcome-banner">
+                        <div class="welcome-content">
+                            <p class="eyebrow">สมุดบันทึกของผู้คุมเกม</p>
+                            <h2>ยินดีต้อนรับ, Dungeon Master</h2>
+                            <p>รวบรวมทุกเรื่องราวและความรู้ไว้ในที่เดียว</p>
+                        </div>
+
+                        <div class="welcome-decoration">⚜</div>
+                    </div>
+
+
+                    <!-- GLOBAL SEARCH -->
+                    <div class="search-container">
+                        <span>⌕</span>
+
+                        <input
+                            type="text"
+                            id="globalSearchInput"
+                            placeholder="ค้นหาข้อมูลจากทุกหมวดหมู่..."
+                        >
+
+                        <button id="clearGlobalSearch" class="clear-search-button">
+                            ✕
+                        </button>
+                    </div>
+
+                    <!-- GLOBAL SEARCH RESULTS -->
+                    <div class="global-search-results" id="globalSearchResults">
+                    </div>
+
+
+                    <!-- QUICK ACCESS -->
+                    <div class="section-heading">
+                        <div>
+                            <p class="eyebrow">ทางลัด</p>
+                            <h3>คลังข้อมูลของฉัน</h3>
+                        </div>
+
+                        <span>QUICK ACCESS</span>
+                    </div>
+
+
+                    <!-- CATEGORY CARDS -->
+                    <div class="quick-grid">
+
+                        <div class="archive-card">
+                            <span class="card-icon">✧</span>
+                            <h4>หมวดหมู่ที่ 1</h4>
+                            <p>เพิ่มคำอธิบายของคุณ</p>
+                        </div>
+
+                        <div class="archive-card">
+                            <span class="card-icon">◇</span>
+                            <h4>หมวดหมู่ที่ 2</h4>
+                            <p>เพิ่มคำอธิบายของคุณ</p>
+                        </div>
+
+                        <div class="archive-card">
+                            <span class="card-icon">♧</span>
+                            <h4>หมวดหมู่ที่ 3</h4>
+                            <p>เพิ่มคำอธิบายของคุณ</p>
+                        </div>
+
+                        <div class="archive-card">
+                            <span class="card-icon">⚜</span>
+                            <h4>หมวดหมู่ที่ 4</h4>
+                            <p>เพิ่มคำอธิบายของคุณ</p>
+                        </div>
+
+                    </div>
+
+
+                    <!-- PINNED AREA -->
+                    <div class="section-heading">
+                        <div>
+                            <p class="eyebrow">พื้นที่ส่วนตัว</p>
+                            <h3>บันทึกสำคัญ</h3>
+                        </div>
+                    </div>
+
+                    <div class="pinned-panel">
+
+                        <div class="pinned-icon">✦</div>
+
+                        <div>
+                            <h4>พื้นที่สำหรับบันทึกข้อมูล</h4>
+                            <p>คุณสามารถเพิ่มข้อมูลที่ต้องการเก็บไว้ได้ที่นี่</p>
+                        </div>
+
+                    </div>
+
+
+                    <!-- RECENT -->
+                    <div class="section-heading recent-heading">
+                        <div>
+                            <p class="eyebrow">ประวัติการใช้งาน</p>
+                            <h3>ดูล่าสุด</h3>
+                        </div>
+                    </div>
+
+                    <div class="empty-panel">
+                        <span>✧</span>
+                        <p>ยังไม่มีข้อมูลที่เปิดดูล่าสุด</p>
+                    </div>
+
+                </section>
+
+                <section class="page" id="reference">
+
+                    <!-- PAGE HEADER -->
+                    <div class="library-header">
+                        <div>
+                            <p class="eyebrow">คลังความรู้ของผู้คุมเกม</p>
+                            <h2>คลังข้อมูลอ้างอิง</h2>
+                            <p class="page-description">
+                                พื้นที่รวบรวมข้อมูลสำหรับการผจญภัย
+                            </p>
+                        </div>
+               <button class="add-category-button" id="addCategoryButton">
+                    + เพิ่มหมวดหมู่
+                </button>
+                        <div class="library-decoration">📖</div>
+                    </div>
+                <input
+                                type="text"
+                                id="categorySearchInput"
+                                placeholder="ค้นหาหมวดหมู่..."
+                >
+
+                    <!-- SEARCH -->
+                    <div class="search-container">
+                        <span>⌕</span>
+                        <input
+                            type="text"
+                            placeholder="ค้นหาข้อมูลในคลัง..."
+                        >
+                    </div>
+
+
+                    <!-- CATEGORY HEADER -->
+                    <div class="section-heading">
+                        <div>
+                            <p class="eyebrow">จัดระเบียบข้อมูล</p>
+                            <h3>หมวดหมู่ทั้งหมด</h3>
+                        </div>
+                        <span>MY LIBRARY</span>
+                    </div>
+                                        
+                    <div class="library-grid">
+
+
+                    </div>
+                    <div class="category-empty-message" id="categoryEmptyMessage">
+                        <span>✧</span>
+                        <h3>ไม่พบหมวดหมู่ที่ค้นหา</h3>
+                        <p>ลองเปลี่ยนคำค้นหา หรือเพิ่มหมวดหมู่ใหม่</p>
+                    </div>
+
+
+                    <!-- CONTENT AREA -->
+                    <div class="section-heading library-content-heading">
+                        <div>
+                            <p class="eyebrow">รายการข้อมูล</p>
+                            <h3>เนื้อหาภายในคลัง</h3>
+                        </div>
+                    </div>
+
+                    <div class="empty-panel">
+                        <span>✧</span>
+                        <p>เลือกหมวดหมู่เพื่อแสดงข้อมูล</p>
+                    </div>
+
+                </section>
+                                
+                <!-- CATEGORY DETAIL PAGE -->
+                <section class="page" id="category-detail">
+
+                    <div class="detail-header">
+
+                        <button class="back-button" id="backToReference">
+                            ← กลับไปคลังข้อมูล
+                        </button>
+
+                        <p class="eyebrow">รายละเอียดหมวดหมู่</p>
+
+                        <h2 id="categoryTitle">ชื่อหมวดหมู่</h2>
+
+                        <p id="categoryDescription">
+                            คำอธิบายของหมวดหมู่
+                        </p>
+
+                    </div>
+
+                    
+                    <div class="detail-toolbar">
+
+                        <div class="detail-search">
+                        <span>⌕</span>
+                        <input
+                            type="text"
+                            id="entrySearchInput"
+                            placeholder="ค้นหาข้อมูลในหมวดหมู่นี้..."
+                        >
+                    </div>
+
+                        <div class="detail-filter">
+                            <span>เรียงตาม:</span>
+                            <select id="entrySortSelect">
+                            <option value="az">ชื่อ A - Z</option>
+                            <option value="za">ชื่อ Z - A</option>
+                            <option value="latest">เพิ่มล่าสุด</option>
+                        </select>
+                        </div>
+
+                    </div>
+
+                    <div class="section-heading entry-list-heading">
+
+                        <div>
+                            <p class="eyebrow">เนื้อหาภายใน</p>
+                            <h3>รายการข้อมูล</h3>
+                        </div>
+
+                        <button class="add-entry-button" id="addEntryButton">
+                            <span>+</span>
+                            เพิ่มรายการ
+                        </button>
+
+                    </div>
+
+
+                    <div class="entry-grid">
+
+                    </div>
+                    <div class="entry-empty-message" id="entryEmptyMessage">
+                        <span>✧</span>
+                        <h3>ยังไม่มีรายการข้อมูล</h3>
+                        <p>เริ่มต้นด้วยการเพิ่มรายการแรกของคุณ</p>
+                    </div>
+                    <!-- INLINE ENTRY DETAIL -->
+
+                    <div class="inline-entry-detail" id="inlineEntryDetail">
+
+                        <div class="section-heading">
+                            <div>
+                                <p class="eyebrow">รายละเอียดรายการ</p>
+                                <h3 id="inlineEntryTitle">เลือกรายการข้อมูล</h3>
+                            </div>
+                        </div>
+
+                        <div class="inline-detail-panel">
+
+                            <div class="detail-placeholder">
+                                <span>✧</span>
+                                <p>เลือกรายการด้านบนเพื่อแสดงรายละเอียด</p>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </section>
+
+
+                <!-- COLLECTIONS PAGE -->
+                <section class="page" id="collections">
+
+                    <div class="page-heading">
+                        <div>
+                            <p class="eyebrow">PERSONAL ARCHIVE</p>
+                            <h2>Collections</h2>
+                            <p class="page-description">
+                                Your personal collections.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="empty-panel">
+                        <span>✧</span>
+                        <p>No collections available yet.</p>
+                    </div>
+
+                </section>
+
+            </div>
+
+        </main>
+
+    </div>
+
+    <!-- ADD ENTRY MODAL -->
+    <div class="modal-overlay" id="addEntryModal">
+
+        <div class="modal-box">
+
+            <div class="modal-header">
+                <div>
+                    <p class="eyebrow">จัดการคลังข้อมูล</p>
+                    <h2>เพิ่มรายการใหม่</h2>
+                </div>
+
+                <button class="modal-close" id="closeEntryModal">
+                    ×
+                </button>
+            </div>
+
+            <div class="modal-body">
+
+                <label for="newEntryTitle">ชื่อรายการ</label>
+                <input
+                    type="text"
+                    id="newEntryTitle"
+                    placeholder="กรอกชื่อรายการ..."
+                >
+
+                <label for="newEntrySubtitle">คำอธิบายสั้น ๆ</label>
+                <input
+                    type="text"
+                    id="newEntrySubtitle"
+                    placeholder="กรอกคำอธิบาย..."
+                >
+
+                <label for="newEntryDescription">รายละเอียดเพิ่มเติม</label>
+                <textarea
+                    id="newEntryDescription"
+                    rows="5"
+                    placeholder="กรอกรายละเอียดของรายการ..."
+                ></textarea>
+
+            </div>
+
+            <div class="modal-footer">
+                <button class="modal-cancel" id="cancelEntryModal">
+                    ยกเลิก
+                </button>
+
+                <button class="modal-save" id="saveEntryButton">
+                    บันทึกรายการ
+                </button>
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- ADD CATEGORY MODAL -->
+<div class="modal-overlay" id="addCategoryModal">
+    <div class="modal-box">
+
+        <div class="modal-header">
+            <div>
+                <p class="eyebrow">จัดการคลังข้อมูล</p>
+                <h2>เพิ่มหมวดหมู่ใหม่</h2>
+            </div>
+
+            <button class="modal-close" id="closeCategoryModal">×</button>
+        </div>
+
+        <div class="modal-body">
+
+            <label for="newCategoryTitle">ชื่อหมวดหมู่</label>
+            <input
+                type="text"
+                id="newCategoryTitle"
+                placeholder="เช่น Monsters, Spells, Items..."
+            >
+
+            <label for="newCategoryDescription">คำอธิบาย</label>
+            <textarea
+                id="newCategoryDescription"
+                rows="4"
+                placeholder="อธิบายเกี่ยวกับหมวดหมู่นี้..."
+            ></textarea>
+
+        </div>
+
+        <div class="modal-footer">
+            <button class="modal-cancel" id="cancelCategoryModal">
+                ยกเลิก
+            </button>
+
+            <button class="modal-save" id="saveCategoryButton">
+                บันทึกหมวดหมู่
+            </button>
+        </div>
+
+    </div>
+</div>
+    
+    <!-- JAVASCRIPT -->
+    <script src="js/app.js"></script>
+</body>
+</html>
